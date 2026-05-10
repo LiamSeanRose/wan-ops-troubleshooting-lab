@@ -8,6 +8,8 @@ topology:
   kinds:
     arista_ceos:
       image: ceos:4.36.0F
+    linux:
+      image: alpine:latest
 
   nodes:
     pe1:
@@ -22,8 +24,16 @@ topology:
     p1:
       kind: arista_ceos
       mgmt-ipv4: 172.40.40.14
+    ce1a:
+      kind: arista_ceos
+      mgmt-ipv4: 172.40.40.21
+    ce2:
+       kind: arista_ceos
+       mgmt-ipv4: 172.40.40.22
 
   links:
     - endpoints: ["pe1:eth1", "p1:eth1"]
     - endpoints: ["pe2:eth1", "p1:eth2"]
     - endpoints: ["pe3:eth1", "p1:eth3"]
+    - endpoints: ["pe1:eth2", "ce1a:eth1"]
+    - endpoints: ["pe2:eth2", "ce2:eth1"]
