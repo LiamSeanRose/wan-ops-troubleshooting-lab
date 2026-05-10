@@ -1,0 +1,7 @@
+# Containerlab runtime state
+clab-*/
+*.bak
+.*.swp
+
+# Logs
+*.log
