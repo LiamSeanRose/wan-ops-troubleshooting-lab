@@ -33,6 +33,9 @@ topology:
     ce3:
         kind: arista_ceos
         mgmt-ipv4: 172.40.40.23
+    internet:
+        kind: arista_ceos
+        mgmt-ipv4: 172.40.40.100
 
   links:
     - endpoints: ["pe1:eth1", "p1:eth1"]
@@ -41,3 +44,6 @@ topology:
     - endpoints: ["pe1:eth2", "ce1a:eth1"]
     - endpoints: ["pe2:eth2", "ce2:eth1"]
     - endpoints: ["pe3:eth2", "ce3:eth1"]
+    - endpoints: ["pe1:eth3", "internet:eth1"]
+    - endpoints: ["pe2:eth3", "internet:eth2"]
+    - endpoints: ["pe3:eth3", "internet:eth3"]

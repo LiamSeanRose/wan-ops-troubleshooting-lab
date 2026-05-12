@@ -21,7 +21,7 @@ with deliberate breakage scenarios for pattern recognition.
 
 - [x] **Phase 1** — Carrier core underlay (OSPF area 0, LDP, MP-BGP VPNv4 full mesh)
 - [x] **Phase 2** — CORP VRF + Sites 1 and 2 (single-homed, OSPF PE-CE)
-- [ ] **Phase 3** — Site 3 + LIA VRF + dedicated ISP for Site 1 *(Phase 3a complete: Site 3 added)*
+- [ ] **Phase 3** — Site 3 + LIA VRF + dedicated ISP for Site 1 *(3a + 3b complete; 3c pending — Site 1 dedicated ISP)*
 - [ ] **Phase 4** — LAGs (PE-CE at Site 2, CE-LAN at Site 1)
 - [ ] **Phase 5** — Site 1 dual-homing + object tracking
 - [ ] **Phase 6** — GRE overlay (CE1a ↔ CE2)
